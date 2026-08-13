@@ -8,3 +8,4 @@ const entryQueryOptions = {
 }
 
 module.exports = entryQueryOptions
+// 정규화. 역정규화 로 하기 

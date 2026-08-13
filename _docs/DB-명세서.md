@@ -28,7 +28,7 @@
 
 ## ERD
 
-```
+```plain
 user (1)    ──<   (N) entry
    id             userId (FK)
 
